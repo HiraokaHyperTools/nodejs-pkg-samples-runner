@@ -1,0 +1,11 @@
+{
+  "name": "tr1",
+  "version": "0.1",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@hiraokahypertools/pst_to_eml": "^0.5.0-alpha.1"
+  }
+}

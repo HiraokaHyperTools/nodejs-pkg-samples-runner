@@ -1,0 +1,14 @@
+{
+  "name": "tr1",
+  "version": "0.1",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@hiraokahypertools/pst-extractor": "^0.5.0-alpha.1",
+    "@types/node": "^25.3.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

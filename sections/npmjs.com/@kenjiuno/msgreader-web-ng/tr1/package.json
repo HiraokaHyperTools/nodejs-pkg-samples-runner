@@ -1,0 +1,11 @@
+{
+  "name": "tr",
+  "version": "0.1",
+  "main": "index.js",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@kenjiuno/msgreader-web-ng": "^0.2.0-alpha1"
+  }
+}

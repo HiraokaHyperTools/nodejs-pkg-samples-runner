@@ -1,0 +1,10 @@
+{
+  "name": "tr",
+  "version": "0.1",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@kenjiuno/msgreader": "^1.28.0"
+  }
+}
